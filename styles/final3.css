@@ -1,0 +1,50 @@
+body{
+    display:flex;
+    justify-content:center;
+    background:#ddd;
+    font-family:Arial, sans-serif;
+}
+.cover{
+    position:relative;
+    width:800px;
+    height:1200px;
+    background-image: url(/images/twomodels.jpg);
+    background-size:cover;
+    background-position:center;
+}
+.logo{
+    text-align:center;
+    position:absolute;
+    font-size:170px;
+    color:rgb(187, 32, 32);
+    font-family:Didot, "Times New Roman", serif;
+}
+.left-text{
+    position:absolute;
+    left:25px;
+    top:430px;
+    color:white;
+}
+.left-text {
+    font-size:50px;
+    margin-bottom:20px;
+}
+.left-text {
+    font-size:28px;
+}
+.headline{
+    position:absolute;
+    bottom:170px;
+    width:100%;
+    text-align:center;
+    color:white;
+}
+.headline h2{
+    font-size:90px;
+    font-weight:200;
+}
+
+.headline p{
+    font-size:32px;
+    margin-top:10px;
+}

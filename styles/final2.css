@@ -1,0 +1,64 @@
+
+body {
+    margin: 0;
+    padding: 0 80px;
+    font-size: 16px;
+    font-family: "Manrope", sans-serif;
+    color: #222;
+}
+header {
+    width: 100%;
+    padding-top: 30px;
+}
+.header-title {
+    font-size: 14px;
+}
+main {
+    width: 100%;
+    display: grid;
+}
+article {
+    padding:0;
+}
+h1 {
+    font-size:64px;
+    font-weight:600;
+    margin:35px 15px;
+}
+article p {
+    max-width:700px;
+}
+.image-wrap {
+    display:flex;
+    gap:25px;
+    margin-top:30px;
+}
+.big-image {
+    width:80%;
+    height:900px;
+    object-fit:cover;
+    display:block;
+}
+.image-wrap p {
+    width:30%;
+    font-size:14px;
+}
+aside {
+    padding-top:80px;
+}
+.small-image {
+    width:100%;
+    height:auto;
+    display:block;
+    margin-bottom:15px;
+}
+aside p {
+    font-size:14px;
+}
+aside img{
+    margin-top:45px;
+}
+footer {
+    margin-top:20px;
+    font-size:14px;
+}
